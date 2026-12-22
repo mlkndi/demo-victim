@@ -1,4 +1,4 @@
-# .github/workflows/demo.yml (уязвимый вариант)
+# .github/workflows/demo.yml (пиннинг по SHA)
 name: demo
 on: [push, workflow_dispatch]
 jobs:
@@ -6,6 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: mlkndi/demo-action@v1
+      - uses: mlkndi/demo-action@e03d3542bec67bb87810b18b448ec808740713bf # v1 (honest)
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
